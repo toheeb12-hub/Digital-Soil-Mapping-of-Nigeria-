@@ -1,29 +1,37 @@
 # Digital-Soil-Mapping-of-Nigeria
-Project Overview
-This project involved developing a national-scale digital soil map of Nigeria using Geographic Information Systems (GIS). The objective was to represent the geographical distribution of different soil units across the country and provide a spatial overview of Nigeria soil characteristics.
-The project demonstrates the use of geospatial data acquisition, GIS-based spatial processing and thematic cartography to communicate soil-resource information at the national level.
-2. Data Sources
-Food and Agriculture Organization (FAO): Soil-related spatial dataset used as the primary source for the mapping exercise.
-Geographic coverage: Nigeria.
-Output: National digital soil distribution map.
-Note: The specific FAO dataset or product name should be included here once confirmed.
-3. GIS Tools and Methods
-Software: QGIS
-Methods and operations:
-Acquisition and organisation of soil-related spatial data.
-Loading and processing of spatial datasets in QGIS.
-Preparation and visualisation of soil information.
-Thematic representation of soil units.
-Map layout design, cartographic styling and export.
-4. Project Workflow
-Data acquisition: Obtained the soil dataset from FAO.
-Data preparation: Organised the downloaded dataset for use in QGIS.
-GIS processing: Loaded and examined the soil data and prepared it for thematic visualisation.
-Thematic mapping: Represented the distribution of soil units across Nigeria using appropriate map symbology.
-Cartographic design: Prepared the map layout, including relevant map elements and a clear legend.
-Map export: Exported the final digital soil map for presentation and documentation.
-5. Final Map
-The final output is a national-scale thematic map illustrating the spatial distribution of mapped soil units across Nigeria.
-File: Nigeria_Digital_Soil_Map.png
-6. Project Relevance
-Digital soil mapping provides an important spatial foundation for understanding soil variability and supporting land-resource assessment. The project demonstrates how GIS can transform soil-related spatial datasets into accessible geographic information relevant to agricultural planning, soil-resource management and environmental assessment.
+### Project Overview
+
+This project involved the production of a national soil map representing the geographical distribution of mapped soil units across Nigeria. The exercise focused on using spatial soil information to develop a thematic representation of the country's soil distribution.
+
+The resulting map provides a national-scale overview of soil variability and demonstrates the use of GIS in organising, visualising and communicating soil-resource information.
+
+### Data Source
+
+- **Provider:** Food and Agriculture Organization (FAO)
+- **Dataset:** Soil-related spatial data obtained from FAO
+- **Geographical coverage:** Nigeria
+
+### Software and Tools
+
+- QGIS
+- FAO soil dataset
+- GIS-based thematic mapping and cartographic layout tools
+
+### Methodology and Workflow
+
+1. **Data acquisition:** Obtained the soil dataset from FAO.
+2. **Data preparation:** Organised the downloaded spatial data for use in QGIS.
+3. **Spatial data handling:** Loaded and examined the soil information within the GIS environment.
+4. **Thematic mapping:** Represented the mapped soil units using distinct colour categories.
+5. **Cartographic visualisation:** Prepared the map layout, legend, north arrow and scale bar.
+6. **Map production:** Exported the final national soil map.
+
+### Final Map
+
+![Nigeria Soil Map](maps/Screenshot_20261212_221516.jpg)
+
+*Figure 1. National thematic soil map showing the distribution of mapped soil units across Nigeria.*
+
+### Project Significance
+
+The project demonstrates how national soil datasets can be translated into spatial information for soil-resource assessment, agricultural land evaluation and environmental planning.
