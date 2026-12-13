@@ -25,6 +25,5 @@ Map export: Exported the final digital soil map for presentation and documentati
 5. Final Map
 The final output is a national-scale thematic map illustrating the spatial distribution of mapped soil units across Nigeria.
 File: Nigeria_Digital_Soil_Map.png
-Alternative format: Nigeria_Digital_Soil_Map.pdf
 6. Project Relevance
 Digital soil mapping provides an important spatial foundation for understanding soil variability and supporting land-resource assessment. The project demonstrates how GIS can transform soil-related spatial datasets into accessible geographic information relevant to agricultural planning, soil-resource management and environmental assessment.
