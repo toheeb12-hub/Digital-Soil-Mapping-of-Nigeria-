@@ -1,4 +1,4 @@
-# Digital-Soil-Mapping-of-Nigeria
+# Digital Soil Mapping of Nigeria
 ### Project Overview
 
 This project involved the production of a national soil map representing the geographical distribution of mapped soil units across Nigeria. The exercise focused on using spatial soil information to develop a thematic representation of the country's soil distribution.
@@ -8,7 +8,7 @@ The resulting map provides a national-scale overview of soil variability and dem
 ### Data Source
 
 - **Provider:** Food and Agriculture Organization (FAO)
-- **Dataset:** Soil-related spatial data obtained from FAO
+- **Dataset:** Soil related spatial data obtained from FAO
 - **Geographical coverage:** Nigeria
 
 ### Software and Tools
@@ -27,8 +27,8 @@ The resulting map provides a national-scale overview of soil variability and dem
 6. **Map production:** Exported the final national soil map.
 
 ### Final Map
+<img width="3507" height="4960" alt="NIGERIA SOIL MAP" src="https://github.com/user-attachments/assets/404d8792-8911-4fe8-b90f-8e340e67f50f" />
 
-![Nigeria Soil Map](maps/Screenshot_20261212_221516.jpg)
 
 *Figure 1. National thematic soil map showing the distribution of mapped soil units across Nigeria.*
 
